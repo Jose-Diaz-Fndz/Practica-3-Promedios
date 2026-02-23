@@ -1,0 +1,12 @@
+C:\JOSÉ DÍAZ 24545\proyecto5\proyecto5\bin\Debug\practica3.exe.config
+C:\JOSÉ DÍAZ 24545\proyecto5\proyecto5\bin\Debug\practica3.exe
+C:\JOSÉ DÍAZ 24545\proyecto5\proyecto5\bin\Debug\practica3.pdb
+C:\JOSÉ DÍAZ 24545\proyecto5\proyecto5\bin\Debug\practica3.xml
+C:\JOSÉ DÍAZ 24545\proyecto5\proyecto5\obj\Debug\proyecto5.vbprojAssemblyReference.cache
+C:\JOSÉ DÍAZ 24545\proyecto5\proyecto5\obj\Debug\practica3.Form1.resources
+C:\JOSÉ DÍAZ 24545\proyecto5\proyecto5\obj\Debug\practica3.Resources.resources
+C:\JOSÉ DÍAZ 24545\proyecto5\proyecto5\obj\Debug\proyecto5.vbproj.GenerateResource.cache
+C:\JOSÉ DÍAZ 24545\proyecto5\proyecto5\obj\Debug\proyecto5.vbproj.CoreCompileInputs.cache
+C:\JOSÉ DÍAZ 24545\proyecto5\proyecto5\obj\Debug\practica3.exe
+C:\JOSÉ DÍAZ 24545\proyecto5\proyecto5\obj\Debug\practica3.xml
+C:\JOSÉ DÍAZ 24545\proyecto5\proyecto5\obj\Debug\practica3.pdb
